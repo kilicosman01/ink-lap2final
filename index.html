@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atatürk İlkeleri ve İnkılâp Tarihi II Sınavı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container" id="quiz-screen">
+        <div class="status" id="status-text">Soru 1 / 20</div>
+        <h2 id="question-text">Soru metni buraya gelecek</h2>
+        <ul class="options-list" id="options-list">
+            </ul>
+        <div class="btn-container">
+            <button id="next-btn" onclick="nextQuestion()">Sonraki Soru</button>
+        </div>
+    </div>
+
+    <div class="quiz-container" id="result-screen">
+        <h3>Tebrikler!</h3>
+        <p>Tüm soruları doğru cevapladınız.</p>
+        <button id="restart-btn" style="display: inline-block; margin-top: 20px;" onclick="startQuiz()">Testi Baştan Başlat</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
